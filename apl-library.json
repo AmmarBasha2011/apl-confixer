@@ -3,7 +3,7 @@
  "package": "confixer",
  "version": "1.0.0",
  "title": "مكتبة confixer للغة APL",
- "description": "مكتبة confixer للغة APL. كلمات عربية للغة APL تلف حزمة confixer.",
+ "description": "إدارة إعدادات حديثة بأسماء عربية: الوصول بالنقاط، والتحقق وفق مخطط، والتجاوزات المتعددة.",
  "entry": "confixer_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
